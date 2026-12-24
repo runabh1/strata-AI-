@@ -1,0 +1,24 @@
+{
+  "model": "SeismicUNet (Trained on Netherlands F3 SEG-Y)",
+  "train_samples": 160,
+  "val_samples": 40,
+  "epochs": 8,
+  "val_loss": 0.3733,
+  "heads": {
+    "faults": {
+      "iou": 0.5848,
+      "dice_f1": 0.738,
+      "pixel_accuracy": 0.9543
+    },
+    "horizons": {
+      "iou": 0.8211,
+      "dice_f1": 0.9018,
+      "pixel_accuracy": 0.9552
+    },
+    "dhi_bright_spots": {
+      "iou": 0.5508,
+      "dice_f1": 0.7104,
+      "pixel_accuracy": 0.9739
+    }
+  }
+}
